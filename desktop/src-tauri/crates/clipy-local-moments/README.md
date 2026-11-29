@@ -137,3 +137,4 @@ Known differences:
   the output is the TypeScript output.
 - Only the v2 plan is produced (the TypeScript planner also has a v1
   projection for desktop builds from before September 2026).
+-See [How Clipy Local picks moments](../../../../docs/moments.md) for a plain-language guide to the thresholds and fusion rules.
